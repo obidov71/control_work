@@ -1,0 +1,13 @@
+{% load static %}
+    <header>
+        <div class="container">
+            <div class="logo">IT Школа</div>
+            <nav>
+                <ul>
+                    <li><a href="{% url 'index' %}" class="active">Главная</a></li>
+                    <li><a href="{% url 'about' %}">О нас</a></li>
+                    <li><a href="{% url 'contact' %}">Контакты</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>

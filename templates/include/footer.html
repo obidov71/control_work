@@ -1,0 +1,27 @@
+{% load static %}
+ <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>IT Школа</h3>
+                    <p>{{settings.description_site}}</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Контакты</h4>
+                    <p>{{settings.email}}</p>
+                    <p>{{settings.number_site}}</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Соцсети</h4>
+                    <div class="social-links">
+                        <a href="{{settings.wk}}"><i class="fab fa-vk"></i></a>
+                        <a href="{{settings.telegram}}"><i class="fab fa-telegram"></i></a>
+                        <a href="{{settings.youtube}}"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 IT Школа. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>

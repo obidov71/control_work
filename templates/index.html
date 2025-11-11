@@ -1,0 +1,43 @@
+{% extends 'include/homepage.html' %}
+{% load static %}
+{% block content %}
+
+{% include 'include/header.html' %} 
+
+    <main>
+        <section class="hero">
+            <div class="container">
+                <h1>Добро пожаловать в IT Школу</h1>
+                <p>{{settings.description_site}}</p>
+                <a href="#courses" class="btn">Наши курсы</a>
+            </div>
+        </section>
+
+        <section id="courses" class="courses">
+            <div class="container">
+                <h2>Наши курсы</h2>
+                <div class="course-grid">
+                    <div class="course-card">
+                        <i class="fas fa-code"></i>
+                        <h3>Веб-разработка</h3>
+                        <p>Изучите HTML, CSS, JavaScript и современные фреймворки</p>
+                    </div>
+                    <div class="course-card">
+                        <i class="fas fa-mobile-alt"></i>
+                        <h3>Мобильная разработка</h3>
+                        <p>Создавайте приложения для iOS и Android</p>
+                    </div>
+                    <div class="course-card">
+                        <i class="fas fa-robot"></i>
+                        <h3>Искусственный интеллект</h3>
+                        <p>Погрузитесь в мир машинного обучения и нейросетей</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+{% include 'include/footer.html' %} 
+
+
+ {% endblock %}
